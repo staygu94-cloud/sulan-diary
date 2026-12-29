@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490">
+<defs>
+ <radialGradient id="room"><stop stop-color="#9280b0"/><stop offset="1" stop-color="#231d40"/></radialGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#718ce0"/><stop offset=".56" stop-color="#ffbcc9"/><stop offset=".72" stop-color="#ffddb5"/><stop offset="1" stop-color="#bbabc9"/></linearGradient>
+ <linearGradient id="red" x2=".4" y2="1"><stop stop-color="#cc6781"/><stop offset=".3" stop-color="#9c3f67"/><stop offset="1" stop-color="#441e44"/></linearGradient>
+ <pattern id="curtain" width="34" height="400" patternUnits="userSpaceOnUse"><path d="M0 0H34V400H0Z" fill="url(#red)"/><path d="M0 0H24L0 400Z" fill="#651d40" opacity=".55"/></pattern>
+ <pattern id="seats" width="96" height="118" patternUnits="userSpaceOnUse"><rect x="2" y="4" width="92" height="113" rx="24" fill="url(#red)" stroke="#391e39" stroke-width="3"/><rect x="11" y="16" width="74" height="56" rx="15" fill="#84325a"/></pattern>
+</defs>
+<rect width="900" height="490" fill="url(#room)"/>
+<path d="M0 0H900V420H0Z" fill="url(#curtain)"/>
+<rect x="118" y="40" width="664" height="345" rx="6" fill="url(#sky)" stroke="#272345" stroke-width="19"/>
+<circle cx="582" cy="237" r="48" fill="#fff4d3"/>
+<path d="M120 232Q290 208 490 295T780 281V380H120" fill="#9684b7"/>
+<path d="M120 300Q300 357 510 289T780 193V380H120" fill="#635889"/>
+<path d="M120 380Q340 265 582 340L780 274V380" fill="#373a65"/>
+<path d="M120 42L0 410H900L780 42Z" fill="#f3e8ff" opacity=".08"/>
+<rect width="1000" height="110" y="353" fill="url(#seats)"/>
+<rect width="1000" height="120" x="-42" transform="translate(0 411)" fill="url(#seats)"/>
+</svg>
