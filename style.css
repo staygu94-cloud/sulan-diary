@@ -203,3 +203,62 @@ button:enabled:active{transform:scale(.96)}
 }
 
 #sleep{background-size:cover;background-position:center}
+
+/* 双角色导航 */
+#profile{pointer-events:auto;padding:4px;gap:4px;min-height:0}
+#profile button{border:1px solid transparent;border-radius:40px;display:flex;align-items:center;gap:8px;padding:4px 16px 4px 5px;min-height:46px}
+#profile button[aria-pressed=true]{border-color:#ffaec9;background:#ffe3ef;color:#a64679;box-shadow:0 2px 6px #cb77962a}
+.wei #profile button[aria-pressed=true]{background:#d9f0ff;color:#456fa3;border-color:#8acdff}
+#profile button:last-child .avatar{background-position:46% 8%}
+#profile button:last-child small{background:#ebf7ff;color:#4679b2}
+#profile b{font-size:18px;letter-spacing:1px}
+#profile small{padding:1px 5px;background:#fff9}
+#profile .avatar{height:52px}
+.wei #actor{left:51%}
+#feeling{position:absolute;top:-12px;right:26px;background:#fff4f8;font-size:14px;line-height:1.7;color:#c35381;border:2px solid white;font-weight:600;letter-spacing:2px;border-radius:20px;padding:0 13px;box-shadow:0 2px 8px #bd799635}
+.wei #feeling{background:#e7f4ff;color:#548ac0}
+.meter.love{color:#c33c75}
+.meter.love>div{height:12px;background:#ffe1ed}
+.meter.love b{font-weight:800;font-size:17px}
+#aside{position:absolute;bottom:calc(var(--bar) + var(--base) + var(--gap) + var(--speak) + 42px);left:50%;transform:translateX(-50%);background:#fffafff5;color:#635580;border:2px solid white;padding:10px 18px;border-radius:18px;font-size:15px;max-width:min(460px,70%);width:max-content;pointer-events:none;line-height:1.6;box-shadow:0 4px 14px #515e8729;animation:enter .3s}
+.clear #aside{display:none}
+@media(max-width:950px){
+ #profile .avatar{height:38px}
+ #profile button{padding:3px 10px 3px 4px;gap:4px}
+ #profile b{font-size:15px}
+ #profile small{font-size:11px}
+}
+@media(max-width:820px),(max-aspect-ratio:1/1){
+ #profile{padding:2px;gap:1px}
+ #profile button{gap:3px;min-height:44px;padding:2px 6px 2px 2px}
+ #profile .avatar{height:32px}
+ #profile small{padding:0 2px;margin-top:1px}
+ #profile b{font-size:14px;letter-spacing:0}
+ #profile .icon{width:12px;height:12px}
+ .meter.love b{font-size:14px}
+ .meter.love>div{height:9px}
+ #feeling{font-size:12px;right:18px;padding:0 10px}
+ #aside{max-width:63%;font-size:13px;padding:8px 12px;bottom:calc(var(--bar) + var(--base) + var(--gap) + var(--speak) + 34px)}
+ #right{top:calc((100% - var(--bar) - var(--base) - var(--speak) + 16px) / 2)}
+}
+@media(max-width:500px){
+ #cal{display:none}
+ #coins{max-width:none;padding:0 10px}
+ #right{top:calc((100% - var(--bar) - var(--base) - var(--speak) + 12px) / 2)}
+}
+@media(max-width:355px){
+ #profile .avatar{height:26px}
+ #profile button{padding-right:4px}
+ #profile b{font-size:13px}
+ #coins{padding:0 5px;font-size:12px}
+ .meter.love b{font-size:12px}
+}
+@media(max-height:620px) and (max-width:820px){
+ #right{gap:4px;top:calc((100% - var(--bar) - var(--base) - var(--speak) + 2px) / 2)}
+ #view{bottom:calc(var(--bar) + var(--base) + var(--speak) + var(--gap) + 8px)}
+}
+
+
+.wei #face{mask-image:radial-gradient(ellipse 16% 8% at 48% 17%,black 66%,transparent 91%)}
+#aside{animation:appear .25s}
+@keyframes appear{from{opacity:0}}

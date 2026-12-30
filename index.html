@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#eaf5ff">
-<meta name="description" content="在海边的公寓遇见苏蓝。聊聊天，一起散步，把今天的小事记进回忆相册。手机和电脑打开即可游玩。">
+<meta name="description" content="与苏蓝和林知微共度日常。聊聊天，一起散步，把今天的小事记进回忆相册。手机和电脑打开即可游玩。">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="苏蓝日记">
 <link rel="icon" type="image/svg+xml" href="./assets/diary.svg">
 <link rel="preload" href="./assets/room.webp" as="image">
-<link rel="preload" href="./assets/sulan.webp" as="image">
+<link rel="preload" href="./assets/lace.webp" as="image">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
-<title>苏蓝日记 · 和小蓝的每一天</title>
-<link rel="stylesheet" href="style.css">
+<title>苏蓝日记 · 与苏蓝、林知微的每一天</title>
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <main id="app">
@@ -20,7 +20,7 @@
  <div id="actor"><div id="figure"><img id="girl" alt="苏蓝"><img id="face" alt=""></div><div id="emote"></div></div>
  <div id="petals" aria-hidden="true"></div>
  <header>
-  <button id="profile" class="glass" data-go="profile"></button>
+  <div id="profile" class="glass" role="group" aria-label="切换角色"></div>
   <div class="tools">
    <button id="coins" class="glass" data-go="shop" aria-label="星币与商店"></button>
    <button id="cal" class="glass" data-go="daily" aria-label="日历与签到"></button>
@@ -30,16 +30,16 @@
  <nav id="left" aria-label="功能"></nav>
  <nav id="right" aria-label="今日"></nav>
  <section id="bottom">
-  <button id="speech" data-go="skip" aria-label="显示完整对白"><b id="name">苏蓝</b><span id="line" aria-live="polite"></span><i></i></button>
+  <button id="speech" data-go="skip" aria-label="显示完整对白"><b id="name">苏蓝</b><small id="feeling"></small><span id="line" aria-live="polite"></span><i></i></button>
   <div id="controls" class="glass"><div id="meters"></div><div id="actions"></div></div>
  </section>
  <button id="view" class="round glass" aria-label="隐藏界面" data-go="view"></button>
- <div id="effects"></div>
+ <div id="effects"></div><div id="aside" role="status" hidden></div>
  <div id="sleep"><div><span>☾</span><h2>晚安，先生。</h2><p id="goodnight"></p><button class="primary" data-go="wake">继续今天的故事</button><small>休息不会跳过日期或清空次数</small></div></div>
 </main>
 <dialog aria-labelledby="title"><div class="head"><h2 id="title"></h2><button data-go="close" aria-label="关闭" id="close"></button></div><article></article><div id="notice"></div></dialog>
 <div id="toast" role="status"></div>
 <input type="file" id="file" accept=".json,application/json" hidden>
-<script src="stories.js"></script><script src="game.js"></script><script src="dialogue.js"></script><script src="icons.js"></script><script src="ui.js"></script>
+<script src="stories.js?v=2"></script><script src="game.js?v=2"></script><script src="dialogue.js?v=2"></script><script src="icons.js?v=2"></script><script src="ui.js?v=2"></script>
 </body>
 </html>
